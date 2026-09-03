@@ -3,7 +3,7 @@
   ### Hi 👋, I'm Nick
 
  
-  ### First-year Software Engineering student
+  ### Second-year Software Developer student
 
 <!-- <p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img
       src="https://github-profile-trophy.vercel.app/?username=nickvmeurs" alt="nickvmeurs" /></a> </p> -->
@@ -28,13 +28,12 @@
     <img src="https://skillicons.dev/icons?i=js,cs,html,css,mysql,php,lua,git,linux" />
   </a>
 </p>
-  
   <img align="center"
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=nickvmeurs&show_icons=true&locale=en&layout=compact"
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=nickvmeurs&langs_count=4&theme=dark"
     alt="nickvmeurs" /></p>
 
 <p>&nbsp;<img align="center"
-    src="https://github-readme-stats.vercel.app/api?username=nickvmeurs&show_icons=true&locale=en" alt="nickvmeurs" />
+    src="https://github-stats-extended.vercel.app/api?username=nickvmeurs&include_all_commits=true&theme=dark" alt="nickvmeurs" />
 </p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nickvmeurs&" alt="nickvmeurs" /></p>
